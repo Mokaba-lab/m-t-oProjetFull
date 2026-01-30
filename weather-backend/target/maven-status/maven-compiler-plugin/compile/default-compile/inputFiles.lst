@@ -1,0 +1,11 @@
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\entity\WeatherAlert.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\config\CorsConfig.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\repository\WeatherAlertRepository.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\controller\WeatherController.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\entity\AlertThresholds.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\repository\WeatherReadingRepository.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\controller\SensorController.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\service\WeatherService.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\entity\WeatherReading.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\repository\AlertThresholdsRepository.java
+C:\Users\MouctarKaba\Downloads\weather-backend\src\main\java\com\weather\weatherbackend\WeatherBackendApplication.java
